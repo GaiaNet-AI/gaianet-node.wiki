@@ -1,0 +1,1 @@
+Various roles on how GaiaNet developers can get involved
