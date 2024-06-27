@@ -28,6 +28,7 @@ Important notice: Please use the following command line to install gaianet node.
 ## Asks:
 - If you have some problems, create a GitHub Issues
 - Collaborate on zkML research
+- Ambassador Program
 
 ## Q&A: 
 
