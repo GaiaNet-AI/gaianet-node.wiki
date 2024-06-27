@@ -1,3 +1,38 @@
+# June 27, 2024
+## GaiaNet Node
+
+What we have done:
+
+Important notice: Please use the following command line to install gaianet node.
+
+``` curl -sSfL 'https://github.com/GaiaNet-AI/gaianet-node/releases/latest/download/install.sh' | bash``` 
+
+1. Add Docker support: https://github.com/GaiaNet-AI/gaianet-node/pull/66
+2. Sync config.json to config_pub.json at gaianet start : https://github.com/GaiaNet-AI/gaianet-node/pull/73
+3. Improve the CI workflow: https://github.com/GaiaNet-AI/gaianet-node/pull/72
+4. Release version 0.1.0 and 0.1.1: 
+- https://github.com/GaiaNet-AI/gaianet-- node/releases/tag/0.1.1
+- https://github.com/GaiaNet-AI/gaianet-node/releases/tag/0.1.0
+5. Update the uninstall.sh script: https://github.com/GaiaNet-AI/gaianet-node/releases/tag/0.1.1
+
+## GaiaNet Domain
+1. Working on the load balancer in domains
+
+## GaiaNet Portal
+1. Add new types of the agent: codestral and chemistry
+2. When you chat with a node, permissioned access (wallet access/aa)
+3. Improve the chatbot UI
+4. Improve the node provider list
+5. Improve the model store
+
+## Asks:
+- If you have some problems, create a GitHub Issues
+- Collaborate on zkML research
+
+## Q&A: 
+
+---
+
 # June 13, 2024
 
 ## Gaianet Node
