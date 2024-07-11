@@ -1,3 +1,41 @@
+# July 9, 2024
+
+## GaiaNet Node
+
+1. Add a new CLI option –upgrade
+https://github.com/GaiaNet-AI/gaianet-node/pull/82
+1. Allow user to customize the chat_batch-size and embedding_batch_size
+https://github.com/GaiaNet-AI/gaianet-node/pull/79
+1. Upgrade the underlying llama.cpp to 3295
+    - The gaianet installer will download the new version automatically
+1. Support Google’s gemma-2-9b and gemma-2-27b
+ https://github.com/GaiaNet-AI/node-configs/tree/main/gemma-2-9b-it
+1. Optimize the integration with Llamaindex
+https://github.com/GaiaNet-AI/docs/pull/15
+1. Integration with Groqbook — Generate an entire book with GaiaNet
+https://docs.gaianet.ai/user-guide/apps/llamaedgebook
+1. Integration with Obsidian Local GPT
+https://docs.gaianet.ai/user-guide/apps/obsidian
+1. Integration with GPTPDF
+https://docs.gaianet.ai/creator-guide/knowledge/pdf#tool-2-gptpdf
+1. Integration with Translation agent
+https://docs.gaianet.ai/tutorial/translator-agent
+
+## Architecture
+API Proxy vs Data Aggregator
+
+
+## GaiNet Domain
+- Adding load balancer for Gaianet domain
+
+## GaiaNet Portal
+- Improve classification of model store
+
+
+## Developer events
+- Abtribum meetup in India
+
+
 # June 27, 2024
 ## GaiaNet Node
 
