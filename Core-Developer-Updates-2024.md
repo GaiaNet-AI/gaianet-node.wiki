@@ -21,7 +21,7 @@ https://docs.gaianet.ai/creator-guide/knowledge/pdf#tool-2-gptpdf
 1. Integration with Translation agent
 https://docs.gaianet.ai/tutorial/translator-agent
 
-## Architecture
+### Architecture
 API Proxy vs Data Aggregator
 
 
