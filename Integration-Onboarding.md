@@ -16,6 +16,8 @@ We are seeking developers to create integrations with GaiaNet. Below are the tas
 Review the provided resources for detailed guidance on building nodes and agent frameworks.
 Select the task you want to build.
 
+### or 
+
 **Option 3. Your own design choice**
 
 * Build whatever it is that you want.
