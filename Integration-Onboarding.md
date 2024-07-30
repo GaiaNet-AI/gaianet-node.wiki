@@ -21,4 +21,4 @@ Select the task you want to build.
 
 * Build whatever it is that you want.
 
-Submit your implementation with documentation and examples of integration.
+Submit your implementation with documentation and examples of integration here: https://github.com/GaiaNet-AI/docs
