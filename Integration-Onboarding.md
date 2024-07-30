@@ -1,4 +1,3 @@
-#Integration with GaiaNet
 ### Overview
 We are seeking developers to create integrations with GaiaNet. Below are the tasks and resources to get you started.
 
