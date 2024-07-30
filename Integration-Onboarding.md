@@ -6,7 +6,7 @@ We are seeking developers to create integrations with GaiaNet. Below are the tas
 * Objective: Set up and run a GaiaNet node to facilitate decentralized AI computations.
 * Resource: [GaiaNet Node GitHub](https://github.com/GaiaNet-AI/gaianet-node?tab=readme-ov-file#run-your-own-gaianet-node)
 
-### or
+**or**
 
 **Option 2. Build an Agent Framework**
 * Objective: Develop an AI agent framework compatible with GaiaNet's infrastructure.
@@ -15,7 +15,7 @@ We are seeking developers to create integrations with GaiaNet. Below are the tas
 Review the provided resources for detailed guidance on building nodes and agent frameworks.
 Select the task you want to build.
 
-### or 
+**or**
 
 **Option 3. Your own design choice**
 
