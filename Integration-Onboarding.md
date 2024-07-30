@@ -17,6 +17,7 @@ Review the provided resources for detailed guidance on building nodes and agent 
 Select the task you want to build.
 
 **Option 3. Your own design choice**
-Build whatever it is that you want.
+
+* Build whatever it is that you want.
 
 Submit your implementation with documentation and examples of integration.
