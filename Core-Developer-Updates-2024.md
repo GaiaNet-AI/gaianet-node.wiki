@@ -14,9 +14,9 @@
 * Mistral-Large-Instruct: https://huggingface.co/gaianet/Mistral-Large-Instruct-2407-GGUF
 * Expanding the range of available LLMs empowers users with more diverse language model options
 
-3. Integration with Llamatutor
+3. Integration with Llamatutor and Llama Coder
 * https://docs.gaianet.ai/user-guide/apps/llamatutor
-* Try it online: https://llamatutor.gaianet.ai/
+* Try it online: https://llamatutor.gaianet.ai/ and https://llamacoder.gaianet.ai/
 * This integration simplifies the training process for users, accelerating development cycles and fostering experimentation with different AI models
 
 4. Support creating embeddings from a CSV file.
