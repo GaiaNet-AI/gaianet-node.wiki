@@ -1,3 +1,52 @@
+# August 8, 2024
+## Gaianet Node
+
+> What we have done
+1. Released Node version 2.5
+* Upgrade the llama.cpp version to b 3463
+* Fix the illegal instruction error (Addressing this critical issue enhances the node's reliability and prevents unexpected crashes, providing a smoother user experience)
+* Important note: there was a conflict between the llama.cpp and the phi-3 models
+* Release note: https://github.com/GaiaNet-AI/gaianet-node/releases
+* By incorporating the latest version of llama.cpp, the foundation of many LLMs, Gaianet benefits from enhanced performance, bug fixes, and potential new features offered by the updated library, directly improving the quality of AI interactions
+
+2. New LLM support
+* Gemma-2-2b-it: https://huggingface.co/gaianet/gemma-2-2b-it-GGUF
+* Mistral-Large-Instruct: https://huggingface.co/gaianet/Mistral-Large-Instruct-2407-GGUF
+* Expanding the range of available LLMs empowers users with more diverse language model options
+
+3. Integration with Llamatutor
+* https://docs.gaianet.ai/user-guide/apps/llamatutor
+* Try it online: https://llamatutor.gaianet.ai/
+* This integration simplifies the training process for users, accelerating development cycles and fostering experimentation with different AI models
+
+4. Support creating embeddings from a CSV file.
+* https://docs.gaianet.ai/creator-guide/knowledge/csv
+* Allowing users to leverage their structured data, Gaianet becomes a more versatile platform, enabling the creation of highly customized AI applications tailored to specific use cases
+
+5. Update the public nodes
+* https://docs.gaianet.ai/user-guide/nodes/
+* Ensuring public nodes are up-to-date with the latest version guarantees users access to the most advanced features and security enhancements
+
+## GaiaNet Portal 
+(https://www.gaianet.ai/chat)
+> What we have done
+* When creating a new conversation, do not retrieve information from the Node API to speed up the creation process.
+* When deleting a conversation, clear the corresponding chat history.
+* When the LLM response is incomplete, users are prevented from switching nodes.
+* When a user has not created a new conversation, add a "New Chat" button on the guide page to make creating a new session easier.
+
+## Feedback
+- introduce GUI for faster adoption, choose the base model, add domain specific app, move into a stage
+- next steps: create bounty for this GUI request, take Docker example, if core (Nov timeline), work with Cookbook.dev faster, more seamless GTM. 
+
+https://console.akash.network/
+The “one click deploy” is important, and it’s what made Heroku popular. Akash was very difficult to deploy via CLI, and once there was a UI it was much easier and more popular.
+
+The “one click deploy” is important, and it’s what made Heroku popular. Switching from CLI to UI will increase the number of node runners.
+
+- discuss with Dabl Club on Core Eng IRL meetup
+
+
 # July 9, 2024
 
 ## GaiaNet Node
