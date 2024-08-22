@@ -13,7 +13,7 @@
 
 ### Integration with Stockbot
 Description: Stockbot is a lightning fast AI Chatbot that responds with live interactive stock charts, financials, news, screeners, and more.
-How to Use:[[ https://docs.gaianet.ai/user-guide/apps/codegpt](https://docs.gaianet.ai/user-guide/apps/codegpt)](https://docs.gaianet.ai/user-guide/apps/stockbot/)
+*How to Use:[[ https://docs.gaianet.ai/user-guide/apps/codegpt](https://docs.gaianet.ai/user-guide/apps/codegpt)](https://docs.gaianet.ai/user-guide/apps/stockbot/)
 
 
 ### Integration with CodeGPT
