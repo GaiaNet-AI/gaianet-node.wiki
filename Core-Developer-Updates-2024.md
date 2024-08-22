@@ -1,3 +1,42 @@
+# August 22, 2024
+
+## Gaianet Node
+
+1. **Released Node version 0.3.2**
+* Solved the CORS problem
+
+2. New llama-api-server and rag-api-server
+* New CLI options: `--threads` , `--grammar` , and `--json-schema`
+
+3. Server Assistant
+*push the node info to the frpc (lightweight & extensible)
+
+Integration with Stockbot
+Description: Stockbot is a lightning fast AI Chatbot that responds with live interactive stock charts, financials, news, screeners, and more.
+How to Use:[ https://docs.gaianet.ai/user-guide/apps/codegpt](https://docs.gaianet.ai/user-guide/apps/codegpt)
+
+
+### Integration with CodeGPT
+* Description: A vs code extension to help developers write code
+* How to Use:[ https://docs.gaianet.ai/user-guide/apps/codegpt](https://docs.gaianet.ai/user-guide/apps/codegpt)
+
+### Integration with Prompt Engineer toolkit 
+* Description: A tool to test the performance of LLM
+* How to Use:[ https://prompt-engineering-toolkit-rho.vercel.app/](https://prompt-engineering-toolkit-rho.vercel.app/)
+
+### Create knowledge embeddings for Dave Krugman
+* Description: build a digital agent for Dave Krugman.
+* How to Use:[ https://dave.gaianet.network/?aia=38f84520bde99d0f](https://dave.gaianet.network/?aia=38f84520bde99d0f)
+
+
+## GaiaNet Portal
+* Finished several components of  the new website
+* Developed Telegram MiniApp for Gaia Agents**
+
+
+## Feedback/Q&A
+
+
 # August 8, 2024
 ## Gaianet Node
 
