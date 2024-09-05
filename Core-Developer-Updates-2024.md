@@ -15,6 +15,7 @@ Description:Migrate to WasmEdge 0.1.4.0
 3. Improve Cryptobot to support web search
 * Description: Cryptobot is a lightning-fast AI Chatbot that responds with live interactive stock charts, financials, news, screeners, and more. When the tool can’t return results, the cryptobot will search content on the web.
 How to Use:[ https://cryptobot-on-gaia.pages.dev/](https://cryptobot-on-gaia.pages.dev/)
+Developer docs: https://github.com/JYC0413/cryptobot-on-gaia
 
 4. Integration with Agent Zero
 * Description: Agent Zero is a general purpose AI agent application. You can simply ask it to accomplish tasks on the command line. It is designed to be dynamic, organically growing, and learning as users use it.
@@ -23,9 +24,10 @@ How to Use:[ https://docs.gaianet.ai/user-guide/apps/agent-zero](https://docs.ga
 5. Integration with Cursor
 * Description: Cursor is an AI-powered code editor / IDE. Using LLMs to generate and review code, Cursor is an alternative to the very popular GitHub Copilot.
 How to Use:[ https://docs.gaianet.ai/user-guide/apps/cursor](https://docs.gaianet.ai/user-guide/apps/cursor)
-Build an agent for Garry Vee
-Description: Build a digital agent for Garry Vee.
-How to Use:[ https://garry.gaianet.network](https://garry.gaianet.network/)
+
+6. Build an agent for GaryVee
+Description: Build a digital agent for GaryVee.
+How to Use:[ https://gary.gaianet.network](https://gary.gaianet.network/)
 
 **New LLM models**
 * https://huggingface.co/gaianet/Llama-3-Taiwan-70B-Instruct-GGUF
