@@ -94,7 +94,11 @@ Description: Stockbot is a lightning fast AI Chatbot that responds with live int
 
 
 ## Feedback/Q&A
-
+1. Alaa - Danielle
+Do you think it would be useful for LLM libraries to include recommended GPU/hardware specs for running models smoothly? Additionally, should there be a classification of modalities (e.g., text, audio, code, images, multimodal) to help users understand the model's capabilities?
+2. 33Audits & dOrg, smart contracts (Carlos)
+3. Gui - follow-up on RLY integration mobile vs web, team vs solo
+4. Gui - needs the new updated GUI for chatbot experience (old one is gone, new brand)
 
 # August 8, 2024
 ## Gaianet Node
