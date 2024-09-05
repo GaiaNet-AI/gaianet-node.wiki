@@ -1,4 +1,4 @@
-# Week of Aug 26th
+# Week of Sept 5th
 We have rebranded to Gaia!  Check out [this tweet](https://twitter.com/Gaianet_AI/status/1828417215625928765) for more information!
 
 ## Gaia Node
