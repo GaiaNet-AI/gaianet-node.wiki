@@ -54,6 +54,9 @@ A brand new website has been launched!
 1. Revised Search Box Prompt Text in LLM Library Section
 1. Fixed Endpoint Display Error in API Tutorial of Chat UI
 
+## Feedback/Q&A
+
+
 # August 22, 2024
 
 ## Gaianet Node
