@@ -9,8 +9,8 @@ Description: allow gaia node to search web content
 Description:Migrate to WasmEdge 0.1.4.0
 * Add Server Assistant component
 * fix the bug: The regular expression does not fully match the output of the tool-call
-* Add BreezeInstructPrompt to support the Breeze-7B-Instruct-v1_0-GGUF model.
-* How to Use:  curl -sSfL '<https://github.com/GaiaNet-AI/gaianet-node/releases/download/0.4.0/install.sh>' | bash
+* Add **BreezeInstructPrompt** to support the Breeze-7B-Instruct-v1_0-GGUF model.
+* How to Use:  **curl -sSfL** '<https://github.com/GaiaNet-AI/gaianet-node/releases/download/0.4.0/install.sh>' | bash
 
 3. Improve Cryptobot to support web search
 * Description: Cryptobot is a lightning-fast AI Chatbot that responds with live interactive stock charts, financials, news, screeners, and more. When the tool can’t return results, the cryptobot will search content on the web.
