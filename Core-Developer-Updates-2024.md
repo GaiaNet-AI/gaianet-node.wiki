@@ -1,3 +1,59 @@
+# Week of Aug 26th
+We have rebranded to Gaia!  Check out [this tweet](https://twitter.com/Gaianet_AI/status/1828417215625928765) for more information!
+
+## Gaia Node
+1. Initial support for web search
+Description: allow gaia node to search web content
+* How to Use:  Waiting for the new version
+2. Pre-Release Gaia node version 0.4.0
+Description:Migrate to WasmEdge 0.1.4.0
+* Add Server Assistant component
+* fix the bug: The regular expression does not fully match the output of the tool-call
+* Add BreezeInstructPrompt to support the Breeze-7B-Instruct-v1_0-GGUF model.
+* How to Use:  curl -sSfL '<https://github.com/GaiaNet-AI/gaianet-node/releases/download/0.4.0/install.sh>' | bash
+
+3. Improve Cryptobot to support web search
+* Description: Cryptobot is a lightning-fast AI Chatbot that responds with live interactive stock charts, financials, news, screeners, and more. When the tool can’t return results, the cryptobot will search content on the web.
+How to Use:[ https://cryptobot-on-gaia.pages.dev/](https://cryptobot-on-gaia.pages.dev/)
+
+4. Integration with Agent Zero
+* Description: Agent Zero is a general purpose AI agent application. You can simply ask it to accomplish tasks on the command line. It is designed to be dynamic, organically growing, and learning as users use it.
+How to Use:[ https://docs.gaianet.ai/user-guide/apps/agent-zero](https://docs.gaianet.ai/user-guide/apps/agent-zero)
+
+5. Integration with Cursor
+* Description: Cursor is an AI-powered code editor / IDE. Using LLMs to generate and review code, Cursor is an alternative to the very popular GitHub Copilot.
+How to Use:[ https://docs.gaianet.ai/user-guide/apps/cursor](https://docs.gaianet.ai/user-guide/apps/cursor)
+Build an agent for Garry Vee
+Description: Build a digital agent for Garry Vee.
+How to Use:[ https://garry.gaianet.network](https://garry.gaianet.network/)
+
+**New LLM models**
+* https://huggingface.co/gaianet/Llama-3-Taiwan-70B-Instruct-GGUF
+* https://huggingface.co/gaianet/Llama-3-Taiwan-70B-Instruct-GGUF
+* https://huggingface.co/gaianet/Breeze-7B-Instruct-v1_0-GGUF
+* xLAM-7b-fc-r-GGUF:[ https://huggingface.co/gaianet/xLAM-7b-fc-r-GGUF](https://huggingface.co/gaianet/xLAM-7b-fc-r-GGUF)
+* xLAM-8*7b-r-GGUF:[ https://huggingface.co/gaianet/xLAM-8x7b-r-GGUF](https://huggingface.co/gaianet/xLAM-8x7b-r-GGUF)
+* xLAM-8*22b-r-GGUF:[ https://huggingface.co/gaianet/xLAM-8x22b-r-GGUF](https://huggingface.co/gaianet/xLAM-8x22b-r-GGUF)
+* xLAM-1b-fc-r-GGUF:[ https://huggingface.co/gaianet/xLAM-1b-fc-r-GGUF/](https://huggingface.co/gaianet/xLAM-1b-fc-r-GGUF/)
+
+
+## Gaia Portal
+What we have done
+A brand new website has been launched! 
+1. Optimized Video Loading Time on Homepage
+1. Revised Footer and Menu Text
+1. Removed Link to Network Map
+1. Modified Welcome Page Text in Chat UI
+1. Corrected Logo for Trending Agent
+1. Resolved Missing Information in Node Info after Node Binding
+1. Fixed Font Display Error in Node List after Node Binding
+1. Resolved Bug in Email Subscription Function
+1. Modified Response after Successful Email Subscription
+1. Displayed 404 Page when Clicking on Grant Program Link in Footer
+1. Removed Bug Bounty from Grant Program
+1. Revised Search Box Prompt Text in LLM Library Section
+1. Fixed Endpoint Display Error in API Tutorial of Chat UI
+
 # August 22, 2024
 
 ## Gaianet Node
