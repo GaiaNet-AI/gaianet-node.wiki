@@ -1,3 +1,52 @@
+# Oct 10, 2024
+
+## Gaia Node
+Current: 140K nodes
+Last week, Nodes: 87,724 to 120,141 (37%)
+
+1. Gaia node released v0.4.6
+    * Description:
+        * Use Llama-3.2-3b as the default node
+        * Nodes can now join a domain by modifying its confi settings
+        * Optimize the default config.json
+            * Moved the entries around so that they can be roughly divided into 4 sections: Node information, Chat LLM, Embedding model, and RAG Knowledge base
+            * Reduced the chat model context size so that it can run on small devices
+            * Used correct context size for the embedding model
+            * Remove calls to finish_single in ```compute_stream``` func for llama-api-server.wasm and rag-api-server.wasm
+                * performance optimization (memory management)
+                * scale/efficiency
+                * handling AI computation streams
+    * How to Use: Download the v0.4.6 version
+
+
+### Node apps
+* CMS tool monitors the status of nodes within the online node list
+    * Nodes with a 404 status will be removed from the Node List in the Chat UI, and high-quality nodes will be prioritized and listed at the top for user access
+    * Video translation to showcase LLM capabilities [[Dub your video into various languages]](https://video-translator.gaianet.ai/)
+    * Mantle agent
+Description: Mantle is a layer 2 project.
+How to use: https://www.gaianet.ai/chat?subdomain=mantle.us.gaianet.network
+
+## Gaia Portal
+
+1. GDN White List Phase Launch
+    * **Description:** The GDN sales event has officially commenced, enabling users to directly search for and acquire domain names or purchase packages for redemption.
+        * [GDN](https://www.gaianet.ai/gaia-domain-name) sales begun
+            * 607 holders
+            * 76% minted
+
+    * **How to Use:**
+        * To participate, navigate to the event page at https://www.gaianet.ai/gaia-domain-name and search for "Gaia Domain Name". Enter the activation code to complete your purchase.
+        * Alternatively, access the event page at https://www.gaianet.ai/gaia-domain-name, select a package, and enter the activation code to finalize your purchase.
+        * Following a successful transaction, you can access the list of purchased domain names by navigating to the "Assets-Gaia Domain Name" option within the login menu.
+        * Additionally, you can view records of individual name orders and package orders by accessing the "Assets-Order History" option within the login menu.
+        * The GDN homepage provides real-time statistics on the number of minted domain names, available discounts, and owner demographics.
+* **Enhanced Throughputs Display in Assets**
+    * Description: The cumulative Throughputs indicator in Assets will now display a more comprehensive set of usage data for users who have not logged into the portal, providing a more detailed understanding of their activity.
+* **Agent Category Launch**
+    * Description: Support for backend expansion of category quantity and corresponding agent addition
+
+
 # Week of Sept 5th
 We have rebranded to Gaia!  Check out [this tweet](https://twitter.com/Gaianet_AI/status/1828417215625928765) for more information!
 
