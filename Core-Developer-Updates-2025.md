@@ -1,3 +1,51 @@
+# Jan 9, 2025 - H1 2025 Engineering Roadmap
+
+# Network Development 
+### 1. EigenLayer AVS integration
+* Monitor uptime and availability of node network
+* Currently 150B+ in throughput processed 
+* https://www.gaianet.ai/network-map
+* Verifiable and provable uptime metrics
+* Immediate penalties for node downtime/misbehavior
+* Improve reliability
+### 2. Migration to full EigenLayer slashing mechanism
+* EigenLayer slashing is the security mechanism
+
+# Portal Development
+### 1. AI agent launchpad
+* Partnering with MotherDAO on agent launches. Season 0 has begun
+* MotherDAO and Gaia devs have built out 3 AI agents to fully run an autonomous hackathon. The grants agent paid out 43K USDC. Additionally 3 more are being built
+* 2 week sprint, Treasury Manager Agent and Community Manager Agent still needed
+### 3. Eliza Integration
+* In collaboration with Collabland, Lit Protocol, Ai16z, Gaia
+* https://github.com/collabland/AI-Agent-Starter-Kit
+### 4. Network/ProtocolAgent store: 
+* domains joining, agent interacting with domains, Domain API interaction support
+* Supports user Domain joining
+* Direct agent app interaction with Domain
+* Domain API interaction support
+* Network/ProtocolAgent store: domains joining, agent interacting with domains, Domain API interaction support
+### 5. Node feature complete and new models supported
+* Enhance RAG functionality and support for new models
+* Gaia can now support 20+ models, not all published on the Gaia [website](https://www.gaianet.ai/llm-library)
+* Why does it matter? Task-Specific Performance, Cost and Resource Efficiency, Customization and Control
+#### Additional 
+* https://huggingface.co/gaianet/Falcon3-3B-Instruct-GGUF/ 
+* https://huggingface.co/gaianet/Falcon3-1B-Instruct-GGUF 
+* https://huggingface.co/gaianet/Megrez-3B-Instruct-GGUF
+* https://huggingface.co/gaianet/Falcon3-7B-Instruct-GGUF
+* https://huggingface.co/gaianet/Falcon3-10B-Instruct-GGUF
+* https://huggingface.co/gaianet/Llama-3_1-Nemotron-51B-Instruct-GGUF
+* https://huggingface.co/gaianet/OuteTTS-0.2-500M-GGUF
+### 6. AI agent Marketplaces
+* Data marketplace (Vana)
+* No-code GUIs
+
+
+
+
+
+
 # Oct 10, 2024
 
 ## Gaia Node
