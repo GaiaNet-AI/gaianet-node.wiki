@@ -1,3 +1,73 @@
+# Jan 23, 2025
+
+# 1. Network Development
+
+**Completed Features**:
+
+1. API KEY [[API PREFERENCE]](https://docs.gaianet.ai/getting-started/api-reference/) [[GET YOUR API KEY]](https://docs.gaianet.ai/getting-started/authentication/)
+    - Users can create their own API key on the settings page and name it accordingly.
+    - The domain can recognize whether the API key exists, but it does not perform request interception.
+    - Update the documentation and website regarding API call examples, adding examples of how to use API keys.
+    - Prepare a system notification to remind users to use API keys when making API calls, to be sent out after the system goes live.
+2. Free API credits for developer
+    - We provide a feature for developers to apply for free credits, which allows them to access specific domains offered by Gaia. Note that once a free developer account is created, it will not be eligible to participate in community reward activities, and the generated throughputs will not be counted towards scoring points. If developers want to participate in community reward activities, they need to register a new wallet account.
+
+3. 3. Gaia Domain for developer API request. 
+    - After applying for free credits, the developer can only access the Gaia Domain through API and cannot earn score rewards from their free API credits usage.
+
+```
+https://rustcoder.gaia.domains/v1
+https://llama3b.gaia.domains/v1
+https://qwen72b.gaia.domains/v1
+https://qwen7b.gaia.domains/v1
+```
+
+4. Chat UI Improvements
+    - Move Domain selection to the right side of the Chat UI, display selected domain on the left. Adjust button layout for a better user interaction experience.
+
+5. Notification
+    - Simple message inbox
+    - Add a notification system to the website, allowing operators to publish various types of system notifications to all users, such as version upgrades, new feature releases, and events, etc. Support configuration of message title, content, and click-to-jump links.
+
+6. 20+ LLM Libraries supported
+Reorganize the LLM Library's structure to support users selecting LLMs based on model brand, parameter size, and vectorization version, and display Domain grouping for different versions of LLMs used.
+* 1. https://huggingface.co/gaianet/Sky-T1-32B-Preview-GGUF
+* 2. https://huggingface.co/gaianet/Phi-3.5-MoE-instruct-GGUF
+* 3. https://huggingface.co/gaianet/phi-4-GGUF
+
+# 1.2 Node
+Feature completed:
+
+1. Released v0.4.15
+    1. Upgrade to `server-assistant v0.3.5`: https://github.com/GaiaNet-AI/server-assistant/releases/tag/0.3.5
+        - Provide system information, including CPU, GPU, RAM and OS, in `server_info` ( Fixes [[#144](https://github.com/GaiaNet-AI/gaianet-node/issues/144)](https://github.com/GaiaNet-AI/gaianet-node/issues/144) )
+    2. Update the value of `domain` field in `config.json` from `us.gaianet.network` to `gaia.domains`
+    3. upgrade the llama.cpp plugin version to 4273
+2. Release llama-api-server 0.16.0
+    1. Refactor llama-api-server and rag-api-server to adapt to breaking changes in llama.cpp
+    2. Support new models: Phi-4, DeepSeek-V3, Qwen2-VL, Falcon3-7B-instruct, Falcon3-10B-Instruct, and Megrez-3b-intruct
+    3. Add the `--split-mode` CLI option
+    4. Waiting for v0.4.16 release
+3. Under testing: support Qwen-VL
+
+# 1.3 Agent
+
+1. Chat UI [[link1]](https://www.gaianet.ai/chat)
+    - Supports user selection of Domain and Node for interaction
+    - Maintains compatibility with non-Domain nodes during the transition period
+2. Agent Store
+    - Supports user Domain joining
+    - Direct Chat Bot interaction with Domain
+    - Domain API interaction support
+3. Agent Classification
+    - Configurable Domain types in operations backend
+    - Multiple layout style support
+4. Backend Configuration
+    - Added Domain support in Agent backend
+5. Usage Statistics
+    - Added chat usage statistics and feature toggles
+    - Prepared for future billing implementation with real-time balance checking
+
 # Jan 9, 2025 - H1 2025 Engineering Roadmap
 
 # Network Development 
