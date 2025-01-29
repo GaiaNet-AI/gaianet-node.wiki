@@ -22,7 +22,7 @@ The Head of Engineering will:
 ## Required Background and Experience
 
 - 8+ years of engineering experience, including at least 3 years in senior engineering management roles
-- Prior experience at Goldman Sachs or similar tier-1 financial institutions, demonstrating ability to operate in high-pressure, detail-oriented environments
+- Prior experience at Goldman Sachs, Deloitte, or similar tier-1 financial/consulting institutions, demonstrating ability to operate in high-pressure, detail-oriented environments
 - Proven track record in blockchain/crypto industry, with hands-on experience building Web3 infrastructure (L1 or L2 experience)
 - Strong background in managing distributed engineering teams and coordinating cross-functional initiatives
 - Exceptional organizational and project management skills with demonstrated ability to drive complex technical projects to completion
