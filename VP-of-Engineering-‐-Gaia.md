@@ -4,11 +4,11 @@
 Gaia is pioneering the future of decentralized AI infrastructure, building an innovative platform that enables everyone to create, deploy, scale, and monetize AI agents. Our technology stack combines cutting-edge components including WasmEdge runtime, open-source LLMs, vector databases, and blockchain infrastructure to create a powerful, decentralized marketplace for AI agent services.
 
 ## The Opportunity
-We are seeking an exceptional Head of Engineering to drive technical excellence and operational efficiency across our organization. In this critical role, you will be responsible for coordinating cross-functional initiatives between our Engineering, DevRel, Product, and Marketing teams (4 people each) while ensuring timely delivery of our technical roadmap.
+We are seeking an exceptional VP of Engineering to drive technical excellence and operational efficiency across our organization. In this critical role, you will be responsible for coordinating cross-functional initiatives between our Engineering, DevRel, Product, and Marketing teams (4 people each) while ensuring timely delivery of our technical roadmap.
 
 ## Primary Responsibilities
 
-The Head of Engineering will:
+The VP of Engineering will:
 
 - Lead strategic technical planning and execution across all engineering initiatives, with a particular focus on coordinating between teams to maintain alignment and momentum
 - Develop and implement engineering processes that enable smooth collaboration between Engineering, DevRel, Product, and Marketing teams
