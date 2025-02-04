@@ -1,5 +1,3 @@
-# VP of Engineering - Gaia
-
 ## About Gaia
 At Gaia we believe that the future of artificial intelligence requires true decentralization. We believe that developers should have access to build their own personalized AI. Gaia is pioneering the future of decentralized AI infrastructure, building a platform that enables everyone to create, deploy, scale, and monetize AI agents. Our technology stack combines cutting-edge components including WasmEdge runtime, open-source LLMs, vector databases, and blockchain infrastructure to create a powerful, decentralized marketplace for AI agent services.
 
