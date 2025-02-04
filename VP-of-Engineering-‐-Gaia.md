@@ -6,7 +6,7 @@ We are seeking an exceptional VP of Engineering to drive technical excellence an
 
 ## Primary Responsibilities
 
-The VP of Engineering will:
+The VP of Engineering will operate like a technical chief of staff:
 
 - Lead strategic technical planning and execution across all engineering initiatives, with a particular focus on coordinating between teams to maintain alignment and momentum
 - Develop and implement engineering processes that enable smooth collaboration between Engineering, DevRel, Product, and Marketing teams
