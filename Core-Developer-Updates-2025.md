@@ -1,3 +1,39 @@
+# Feb 6, 2025
+
+## 1. Network Development
+1. Support the latest LLMs on gaia nodes on the continuous basis
+- DeepSeek-R1, locally in 10 mins 
+> - https://www.npmjs.com/package/gaia-deploy
+> - https://huggingface.co/gaianet/DeepSeek-R1-Distill-Llama-8B-GGUF
+> - https://x.com/HarishKotra/status/1882403316640161855
+
+**Completed Features**:
+
+1. Better error message when the gaiaCredit is not enough
+    1. Make it easier for user to understand
+2. Better instruction when buying a Gaia domain name 
+    - Recommend users to buy Gaia Domain Package instead of a single domain name
+3.  Add clear instruction to instruct users to launch their domain
+    - Remind users to launch the domain after buying successfully..
+4. Add clear instruction to instruct users to join a domain when connected node successfully
+    - Remind users to join a Gaia domain after bought successfully.
+5. Add a new task: launch a Gaia Domain
+    - Simple message inbox
+    - Add a notification system to the website, allowing operators to publish various types of system notifications to all users, such as version upgrades, new feature releases, and events, etc. Support configuration of message title, content, and click-to-jump links.
+
+## 2. Agents
+1. Launch tokens for your agents
+- https://github.com/harishkotra/gaia-meme-coin-generator
+2. Agent Store
+    - Supports user Domain joining
+    - Direct Chat Bot interaction with Domain
+    - Domain API interaction support
+3. Agent Classification
+    - Configurable Domain types in operations backend
+    - Multiple layout style support
+4. Backend Configuration
+    - Added Domain support in Agent backend
+
 # Jan 23, 2025
 
 # 1. Network Development
