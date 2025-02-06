@@ -22,6 +22,8 @@
     - Add a notification system to the website, allowing operators to publish various types of system notifications to all users, such as version upgrades, new feature releases, and events, etc. Support configuration of message title, content, and click-to-jump links.
 
 ## 2. Agents
+Agents with on-chain rails: https://x.com/sydneylai/status/1887584340013699423
+
 1. Launch tokens for your agents
 - https://github.com/harishkotra/gaia-meme-coin-generator
 2. Agent Store
