@@ -2,12 +2,11 @@
 At Gaia we believe that the future of artificial intelligence requires true decentralization. We believe that developers should have access to build their own personalized AI. Gaia is pioneering the future of decentralized AI infrastructure, building a platform that enables everyone to create, deploy, scale, and monetize AI agents. Our technology stack combines cutting-edge components including WasmEdge runtime, open-source LLMs, vector databases, and blockchain infrastructure to create a powerful, decentralized marketplace for AI agent services.
 
 ## The Opportunity
-The VP of Engineering role is now refined as Director of Product Engineering.
-We are seeking an exceptional Director of Product Engineering to drive technical excellence and operational efficiency across our organization. In this critical role, you will be responsible for being able to design and ship a product, and also coordinating cross-functional initiatives between our Engineering, DevRel, Product, and Marketing teams (4 people each) while ensuring timely delivery of our technical roadmap.
+We are on a mission to foster a culture of tight knit focus and speed of execution. Giving everyone the same title keeps team members focused on the mission instead of on chasing titles for themselves. We are seeking an exceptional Member of the Technical Staff to drive technical excellence and operational efficiency across our organization. In this critical role, you will be responsible for being able to design and ship a product, and also coordinating cross-functional initiatives between our Engineering, DevRel, Product, and Marketing teams while ensuring timely delivery of our technical roadmap.
 
 ## Primary Responsibilities
 
-The Director of Product Engineering will know how to design and scale a product from 1 to 100:
+The Member of the Technical Staff will know how to design and scale a product from 1 to 100:
 
 - Lead strategic technical planning and execution across all product and engineering initiatives, with a particular focus on coordinating between teams to maintain alignment and momentum
 - Develop and implement engineering processes that enable smooth collaboration between Engineering, DevRel, Product, and Marketing teams
