@@ -47,7 +47,6 @@ The Member of the Technical Staff will know how to design and scale a product fr
 ## What We Offer
 
 - Opportunity to shape the future of decentralized AI infrastructure
-- Competitive compensation package including token allocation
 - Flexible work environment with high autonomy
 - Collaborative culture with direct access to founders
 - Chance to work with cutting-edge technology at the intersection of AI and blockchain
