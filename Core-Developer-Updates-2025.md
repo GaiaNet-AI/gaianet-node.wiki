@@ -1,3 +1,47 @@
+# Feb 20, 2025
+
+## 1. Network Development
+
+**Completed Features**:
+
+1. Change the way to join a domain
+2. Rebuild the landing page
+3. Force using Developer API key to access developer domain
+
+## 2. Node
+
+**Feature completed:**
+
+1. New release **GaiaNet-Node v0.4.19**
+    - Upgrade to `server-assistant v0.4.2`
+    - fix bugs in the `rag-apiserver.wasm`
+    - Add `--include-usage` CLI option. Note that the `include_usage` param in requests has higher priority than the `--include-usage` CLI option.
+2. Update the local chatbot UI to support deepseek’s think function.
+3. Convert new models
+    1. https://huggingface.co/gaianet/Llama-3.2-3B-Instruct-Uncensored-GGUF
+4. Update the existing new models
+    1. https://huggingface.co/gaianet/Meta-Llama-3.1-8B-Instruct-GGUF
+    2. https://huggingface.co/gaianet/Llama-3.2-1B-Instruct-GGUF
+    3. https://huggingface.co/gaianet/Llama-3.2-3B-Instruct-GGUF
+
+**Ongoing Features**:
+
+1. Testing: Support ARM 64 platform
+2. Recruiting native Windows support
+
+## Agent:
+
+1. Agent
+https://agent.drpepe.ai/
+
+Built with Eliza, Decentralized by Gaia
+
+2. 
+
+**Ongoing Features**:
+
+1. Allow domain to change the required LLM
+
 # Feb 6, 2025
 
 ## 1. Network Development
