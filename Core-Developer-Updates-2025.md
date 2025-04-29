@@ -1,3 +1,42 @@
+# Apr 30, 2025
+
+## 1. Network Development
+
+**Completed Features**:
+
+1. fixed the login problem
+2. Improve the Chatbot UI to support the model with think ability
+3. Allow domain operator to adjust the required LLM
+
+## 2. Node
+
+**Feature completed:**
+
+1. Pre-released **GaiaNet-Node v0.5.0**
+    - Add gaia-nexus to make the LLM API server async
+    - Upgrade a new version of llama-api-server.wasm
+    - Remove `rag-api-server`
+    - Remove `server-assistant`
+2. Released **GaiaNet-Node v0.4.27**
+    - Support llama-4 tool calls
+    - Improve the reliability of handling the concurrent requests
+3. Released **GaiaNet-Node v0.4.26**
+    - Support [[Llama-4](https://huggingface.co/second-state/Llama-4-Scout-17B-16E-Instruct-GGUF)](https://huggingface.co/second-state/Llama-4-Scout-17B-16E-Instruct-GGUF) (text-only)
+    - Fix the generation mixing issue when handling multiple requests
+    - upgrade `ggml plugin b5074`
+4. Convert new models
+    1. https://huggingface.co/gaianet/Llama-4-Scout-17B-16E-Instruct-GGUF
+5. A initial demo of MCP server with Gaia
+    - https://github.com/apepkuss/mcp-examples/releases/tag/0.1.0
+6. Test upgrading node version seamlessly
+
+**Ongoing Features**:
+
+1. Support keyword search
+
+
+
+---
 # Feb 20, 2025
 
 ## 1. Network Development
