@@ -2,30 +2,34 @@
 
 ## 1. Network Development
 
-**Completed Features**:
+**Completed Features: **
 
-1. fixed the login problem
-2. Improve the Chatbot UI to support the model with think ability
-3. Allow domain operator to adjust the required LLM
+1. Fixed the login problem
+2. Chatbot UI improvements to support models with `thinking` ability.
+3. Feature to allow domain operators to adjust the LLM requirements
 
 ## 2. Node
 
-**Feature completed:**
+**Completed Features: **
 
 1. Pre-released **GaiaNet-Node v0.5.0**
     - Add gaia-nexus to make the LLM API server async
-    - Upgrade a new version of llama-api-server.wasm
+    - Upgrade to a new version of llama-api-server.wasm
     - Remove `rag-api-server`
     - Remove `server-assistant`
 2. Released **GaiaNet-Node v0.4.27**
-    - Support llama-4 tool calls
+    - Support for llama-4 tool calls
     - Improve the reliability of handling the concurrent requests
 3. Released **GaiaNet-Node v0.4.26**
     - Support [[Llama-4](https://huggingface.co/second-state/Llama-4-Scout-17B-16E-Instruct-GGUF)](https://huggingface.co/second-state/Llama-4-Scout-17B-16E-Instruct-GGUF) (text-only)
     - Fix the generation mixing issue when handling multiple requests
     - upgrade `ggml plugin b5074`
-4. Convert new models
-    1. https://huggingface.co/gaianet/Llama-4-Scout-17B-16E-Instruct-GGUF
+4. Support for new models
+   1. https://huggingface.co/gaianet/Llama-4-Scout-17B-16E-Instruct-GGUF
+   2. https://huggingface.co/collections/gaianet/qwen3-68119646494dfe83a14c15e7
+   3. https://huggingface.co/gaianet/Tessa-T1-14B-GGUF
+   4. https://huggingface.co/gaianet/Mistral-Small-3.1-24B-Instruct-2503-GGUF
+   5. https://huggingface.co/gaianet/Llama-4-Scout-17B-16E-Instruct-GGUF
 5. A initial demo of MCP server with Gaia
     - https://github.com/apepkuss/mcp-examples/releases/tag/0.1.0
 6. Test upgrading node version seamlessly
