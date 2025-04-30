@@ -2,7 +2,7 @@
 
 ## 1. Network Development
 
-**Completed Features: **
+**Completed Features:**
 
 1. Fixed the login problem
 2. Chatbot UI improvements to support models with `thinking` ability.
@@ -10,7 +10,7 @@
 
 ## 2. Node
 
-**Completed Features: **
+**Completed Features:**
 
 1. Pre-released **GaiaNet-Node v0.5.0**
     - Add gaia-nexus to make the LLM API server async
